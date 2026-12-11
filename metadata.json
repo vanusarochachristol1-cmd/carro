@@ -1,0 +1,6 @@
+{
+  "name": "Vértice Automóveis — Cupê Esportivo 2024",
+  "description": "Landing page exclusiva para venda de veículo selecionado com ficha técnica completa, galeria detalhada, laudo cautelar e formulário de interesse direto.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
